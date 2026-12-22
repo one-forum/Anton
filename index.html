@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-size="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Статья ОНЭкипедии об Антоне Алешко и событиях 13 ноября 2026 года.">
+  <title>Алешко Антон Витальевич — ОНЭкипедия</title>
+  <style>
+:root {
+  color-scheme: light;
+  --bg: #fff;
+  --panel: #f8f9fa;
+  --tint: #eaf0fa;
+  --ink: #202122;
+  --muted: #54595d;
+  --rule: #a2a9b1;
+  --border: #c8ccd1;
+  --link: #3156a8;
+  --size: 1rem;
+  --serif: Georgia, "Times New Roman", serif;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #101418;
+  --panel: #20262c;
+  --tint: #222f46;
+  --ink: #eaecf0;
+  --muted: #c5ccd4;
+  --rule: #7d8995;
+  --border: #485663;
+  --link: #a9c1ff;
+}
+:root[data-size="large"] { --size: 1.17rem; }
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.skip { position: absolute; top: -5rem; left: 1rem; z-index: 4; background: var(--bg); padding: .5rem; }
+.skip:focus { top: .5rem; }
+.frame { width: min(100% - 3.5rem, 1370px); margin-inline: auto; }
+.site-header { border-bottom: 1px solid var(--border); }
+.site-header .frame { display: flex; align-items: center; gap: clamp(1.3rem, 5vw, 5rem); min-height: 77px; padding-block: .7rem; }
+.brand { display: inline-flex; gap: .7rem; align-items: center; flex-shrink: 0; color: var(--ink); font: 1.72rem/1 var(--serif); }
+.mark { display: grid; place-items: center; width: 40px; height: 36px; border: 1px solid var(--rule); border-bottom: 3px double var(--rule); background: var(--panel); font: 700 .8rem var(--serif); }
+.search { position: relative; display: flex; flex: 1; max-width: 470px; min-width: 0; }
+input, button { font: inherit; }
+.search input { flex: 1; min-width: 0; padding: .4rem .65rem; border: 1px solid var(--rule); border-radius: 2px 0 0 2px; background: var(--bg); color: var(--ink); }
+button { min-height: 38px; padding: .4rem .75rem; border: 1px solid var(--rule); background: var(--panel); color: var(--ink); font-weight: 650; cursor: pointer; }
+.search button { margin-left: -1px; border-radius: 0 2px 2px 0; }
+button:hover { background: var(--tint); }
+.search-results { position: absolute; z-index: 3; inset: calc(100% + 4px) 0 auto; padding: .6rem .8rem; background: var(--bg); border: 1px solid var(--rule); box-shadow: 0 4px 12px #0002; }
+.search-results p { margin: 0; }
+.search-results ul { margin: .25rem 0 0; padding-left: 1.1rem; }
+.article-grid {
+  display: grid;
+  grid-template-columns: minmax(9rem, 1fr) minmax(0, 4.7fr) minmax(8.5rem, .9fr);
+  grid-template-areas: ". heading ." "toc content appearance" ". categories .";
+  column-gap: clamp(1.4rem, 3vw, 3rem);
+  margin-block: 1.9rem 2.5rem;
+  align-items: start;
+}
+.article-header { grid-area: heading; margin-bottom: 1.15rem; }
+h1, .story h2 { font-family: var(--serif); font-weight: 400; line-height: 1.22; border-bottom: 1px solid var(--rule); }
+h1 { margin: 0; padding-bottom: .28rem; font-size: clamp(1.8rem, 3.4vw, 2.65rem); letter-spacing: -.025em; }
+.article-tools { display: flex; justify-content: space-between; gap: .75rem; align-items: center; border-bottom: 1px solid var(--border); font-size: .88rem; }
+.article-tab { padding: .48rem .08rem .4rem; border-bottom: 2px solid var(--ink); font-weight: 650; }
+.appearance-link { display: none; }
+.contents { grid-area: toc; }
+.appearance { grid-area: appearance; }
+.contents, .appearance { position: sticky; top: 1rem; min-width: 0; font-size: .88rem; }
+summary { padding: 0 0 .45rem; border-bottom: 1px solid var(--border); font-weight: 700; cursor: pointer; }
+.contents ol { margin: .65rem 0 0; padding-left: 1.2rem; }
+.contents li { margin-bottom: .55rem; line-height: 1.35; }
+.appearance fieldset { margin: .7rem 0 0; border: 0; padding: 0; }
+.appearance legend { color: var(--muted); font-size: .8rem; margin-bottom: .25rem; }
+.appearance label { display: flex; align-items: center; gap: .4rem; min-height: 29px; }
+.appearance input { margin: 0; accent-color: var(--link); }
+.article-content { grid-area: content; min-width: 0; }
+.intro { font-size: var(--size); }
+.article-note { width: fit-content; margin: 0 0 .8rem; padding: .32rem .62rem; border-left: 3px solid var(--link); background: var(--tint); font-size: .83rem; }
+.lead { margin: 0 0 .9rem; }
+.infobox { float: right; width: min(37%, 255px); margin: 0 0 .85rem 1.35rem; padding: .38rem; border: 1px solid var(--rule); background: var(--panel); font-size: .85rem; }
+.infobox h2 { margin: 0 0 .44rem; padding: .25rem .4rem; background: var(--tint); text-align: center; font-size: .96rem; }
+figure { margin: 0; min-width: 0; }
+figure a, figure img { display: block; }
+figure img { width: 100%; height: auto; }
+.infobox img { max-width: 170px; margin-inline: auto; }
+figcaption { padding: .36rem .45rem; color: var(--muted); font-size: .82rem; line-height: 1.4; }
+.infobox figcaption { text-align: center; }
+.facts { margin: .3rem 0 0; }
+.facts div { display: grid; grid-template-columns: 1.1fr 1.45fr; gap: .35rem; padding: .25rem .38rem; border-top: 1px solid var(--border); }
+.facts dt { font-weight: 650; }
+.facts dd { margin: 0; }
+.story { font-size: var(--size); }
+.story h2 { margin: 1.4rem 0 .75rem; padding-bottom: .24rem; font-size: clamp(1.42rem, 2.2vw, 1.85rem); }
+.story section:first-child h2 { margin-top: .25rem; }
+.story p { margin: 0; line-height: 1.65; }
+.scene { margin-bottom: .9rem; }
+.scene.with-photo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(155px, 30%); gap: 1.1rem; align-items: start; }
+.scene-pair .figures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; width: min(100%, 520px); margin-top: .65rem; align-items: start; }
+.figures figure { padding: .2rem; border: 1px solid var(--border); background: var(--panel); }
+.scene img { max-height: 375px; object-fit: contain; background: var(--panel); }
+.scene:target, .story section:target h2 { background: var(--tint); }
+.categories { grid-area: categories; margin-top: 1.35rem; padding: .5rem .7rem; border: 1px solid var(--border); background: var(--panel); font-size: .82rem; }
+.footer .frame { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 0 1.2rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .82rem; }
+.viewer { width: fit-content; max-width: calc(100% - 1.5rem); max-height: 94vh; background: var(--bg); color: var(--ink); border: 1px solid var(--rule); padding: .65rem; overflow: auto; }
+.viewer::backdrop { background: #101418d9; }
+.viewer-head { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .55rem; }
+.viewer-head p { margin: 0; font-weight: 650; }
+.viewer img { display: block; width: auto; height: auto; max-width: 100%; max-height: 75vh; margin-inline: auto; }
+@media (max-width: 1140px) {
+  .article-grid {
+    grid-template-columns: minmax(8rem, 1fr) minmax(0, 5fr);
+    grid-template-areas: ". heading" "toc content" ". categories" ". appearance";
+  }
+  .appearance { position: static; margin-top: 1.1rem; }
+  .appearance-link { display: inline; }
+}
+@media (max-width: 760px) {
+  .frame { width: calc(100% - 2rem); }
+  .site-header .frame { min-height: 0; gap: .65rem; flex-wrap: wrap; }
+  .brand { gap: .5rem; font-size: 1.44rem; }
+  .mark { width: 32px; height: 29px; }
+  .search { flex-basis: 100%; max-width: none; }
+  .search input, button { min-height: 44px; }
+  .article-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "heading" "toc" "content" "categories" "appearance";
+    margin-block: 1rem 1.5rem;
+  }
+  .article-header { margin-bottom: .75rem; }
+  .article-tools { min-height: 44px; }
+  .contents { position: static; margin-bottom: .9rem; }
+  summary { min-height: 44px; padding: .63rem .62rem; border: 1px solid var(--border); background: var(--panel); }
+  .contents ol { margin: .45rem 0 .45rem .65rem; }
+  .contents li { margin-bottom: 0; }
+  .contents a { display: block; padding-block: .5rem; }
+  .infobox { float: none; width: min(100%, 360px); margin: .85rem 0; }
+  .intro { display: flex; flex-direction: column; }
+  .lead { order: -1; margin: 0; }
+  .article-note { order: -2; }
+  .scene.with-photo, .scene-pair .figures { display: block; }
+  .figures { width: min(100%, 460px); margin-top: .65rem; }
+  .figures figure + figure { margin-top: .75rem; }
+  .scene img { max-height: none; }
+  .appearance label { min-height: 44px; }
+}
+@media print {
+  .site-header, .skip, .article-tools, .contents, .appearance, .footer { display: none; }
+  .frame { width: auto; }
+  .article-grid { display: block; margin: 0; }
+  figure, .infobox { break-inside: avoid; }
+}
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#title">К статье</a>
+  <header class="site-header">
+    <div class="frame">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">ОНЭ</span>ОНЭкипедия</a>
+      <form class="search" role="search">
+        <input id="article-search" type="search" placeholder="Поиск по статье" aria-label="Поиск по статье" autocomplete="off">
+        <button type="submit">Найти</button>
+        <div id="search-results" class="search-results" hidden><p role="status"></p><ul></ul></div>
+      </form>
+    </div>
+  </header>
+  <main class="frame">
+    <article class="article-grid" aria-labelledby="title">
+      <header class="article-header">
+        <h1 id="title">Алешко Антон Витальевич</h1>
+        <div class="article-tools"><span class="article-tab">Статья</span><a class="appearance-link" href="#appearance">Внешний вид</a></div>
+      </header>
+      <details class="contents" open>
+        <summary>Содержание</summary>
+        <nav aria-label="Содержание статьи">
+          <ol>
+            <li><a href="#contract">Контракт и встреча в чайной</a></li>
+            <li><a href="#call">Звонок</a></li>
+            <li><a href="#games">Игры за городом</a></li>
+            <li><a href="#puzzles">Две загадки</a></li>
+            <li><a href="#stage">Последние слова</a></li>
+          </ol>
+        </nav>
+      </details>
+      <div class="article-content">
+        <div class="intro">
+          <p class="article-note">Страшные события</p>
+          <aside class="infobox" aria-labelledby="infobox-title">
+            <h2 id="infobox-title">Антон Алешко</h2>
+            <figure class="portrait">
+              <a href="%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE.jpg" aria-label="Открыть портрет в полном размере"><img width="1162" height="1280" src="%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%BE%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE.jpg" alt="Портрет Антона Алешко в белой рубашке" fetchpriority="high"></a>
+              <figcaption>Антон Алешко</figcaption>
+            </figure>
+            <dl class="facts">
+              <div><dt>Родился</dt><dd><time datetime="2008-03-19">19 марта 2008</time></dd></div>
+              <div><dt>Погиб</dt><dd><time datetime="2026-11-13">13 ноября 2026</time></dd></div>
+            </dl>
+          </aside>
+          <p class="lead"><strong>Алешко Антон Витальевич</strong> — герой истории о похищении после сделки компании ОНЭ. В пятницу, 13 ноября 2026 года, он и его друзья собрались в чайной отметить контракт. На одном из снимков того вечера Антон подносит телефон к уху. После этого звонка всех похитили.</p>
+        </div>
+        <div class="story" id="story">
+          <section id="contract" aria-labelledby="contract-title">
+            <h2 id="contract-title">Контракт и встреча в чайной</h2>
+            <div class="scene" id="contract-1">
+              <p>Крупный контракт должен был вывести ОНЭ в лидеры. За него боролась и другая компания. Из-за соперничества у ОНЭ уже были трудности, и Антон помог компании удержаться в борьбе и получить сделку. Для его команды это был повод праздновать. Проигравшая сторона решила отомстить.</p>
+            </div>
+            <div class="scene with-photo" id="contract-2">
+              <p>В пятницу, 13 ноября 2026 года, Антон встретился с одногруппниками в чайной. Четверо из компании друзей работали в ОНЭ. Один из них, как и Антон, занимал крупную должность. За чаем смеялись и обсуждали, как теперь будут работать вместе. Самое трудное, казалось, уже позади.</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D1%87%D0%B0%D0%B9%D0%BD%D0%B0%D1%8F.jpg" aria-label="Открыть фото «Встреча в чайной» в полном размере"><img width="1280" height="960" src="%D1%87%D0%B0%D0%B9%D0%BD%D0%B0%D1%8F.jpg" alt="Друзья за столом в чайной" loading="lazy" decoding="async"></a>
+                  <figcaption>Встреча в чайной</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="scene with-photo" id="contract-3">
+              <p>На общем фото за столом трое. Если смотреть на него отдельно, это просто снимок с посиделок. В архиве у него другая подпись: «За несколько минут до похищения».</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D0%B7%D0%B0%20%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%BC%D0%B8%D0%BD%D1%83%D1%82%20%D0%B4%D0%BE%20%D0%BF%D0%BE%D1%85%D0%B8%D1%89%D0%B5%D0%BD%D0%B8%D1%8F.jpg" aria-label="Открыть фото «За несколько минут до похищения» в полном размере"><img width="959" height="1280" src="%D0%B7%D0%B0%20%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%BC%D0%B8%D0%BD%D1%83%D1%82%20%D0%B4%D0%BE%20%D0%BF%D0%BE%D1%85%D0%B8%D1%89%D0%B5%D0%BD%D0%B8%D1%8F.jpg" alt="Трое друзей на общем фото за столом" loading="lazy" decoding="async"></a>
+                  <figcaption>За несколько минут до похищения</figcaption>
+                </figure>
+              </div>
+            </div>
+          </section>
+          <section id="call" aria-labelledby="call-title">
+            <h2 id="call-title">Звонок</h2>
+            <div class="scene with-photo" id="call-1">
+              <p>Потом телефоны зазвонили один за другим. Кто-то отошёл от стола, чтобы ответить. Антон остался в кресле. На следующем кадре телефон уже у его уха, а за его спиной ребята стоят у прохода.</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D0%B0%D0%B4%D0%B0%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%B8%D0%BB%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BE%D0%BA.jpg" aria-label="Открыть фото «Начало ада. Антон отвечает на звонок» в полном размере"><img width="960" height="1280" src="%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D0%B0%D0%B4%D0%B0%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BF%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%B8%D0%BB%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%BE%D0%BA.jpg" alt="Антон с телефоном в кресле у чайного стола" loading="lazy" decoding="async"></a>
+                  <figcaption>Начало ада. Антон отвечает на звонок</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="scene" id="call-2">
+              <p>Что Антон услышал в трубке, неизвестно. Вскоре в чайную ворвались люди, которые забрали всех. На снимке ещё видно чайник на столе. Следующий кадр в этой истории уже сделан за городом.</p>
+            </div>
+          </section>
+          <section id="games" aria-labelledby="games-title">
+            <h2 id="games-title">Игры за городом</h2>
+            <div class="scene with-photo" id="games-1">
+              <p>За городом выяснилось, что похищенные из чайной были не единственными. Людей разделили на команды и объявили правила. Живыми выйдут те, кто справится с заданиями.</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D0%B2%D0%B5%D0%B4%D1%83%D1%82%20%D0%B8%D1%85%20%D0%BD%D0%B0%20%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82%20%D0%B8%D0%B3%D1%80%D1%8B.jpg" aria-label="Открыть фото «По дороге к месту проведения игр» в полном размере"><img width="1280" height="853" src="%D0%B2%D0%B5%D0%B4%D1%83%D1%82%20%D0%B8%D1%85%20%D0%BD%D0%B0%20%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82%20%D0%B8%D0%B3%D1%80%D1%8B.jpg" alt="Участники идут к месту проведения игр" loading="lazy" decoding="async"></a>
+                  <figcaption>По дороге к месту проведения игр</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="scene with-photo" id="games-2">
+              <p>Антон шёл туда с мыслью, что они ещё могут выиграть. Часть команды отправили выполнять другое задание. Антон и те, кто остался, взялись за загадку. Перед тем как вернуться к остальным, они сфотографировались, как отряд на задании. На снимке некоторые даже улыбаются.</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D0%B9%D1%81%D1%8F%20%D0%BE%D1%82%D1%80%D1%8F%D0%B4.jpg" aria-label="Открыть фото «Оставшийся отряд» в полном размере"><img width="1280" height="960" src="%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D0%B9%D1%81%D1%8F%20%D0%BE%D1%82%D1%80%D1%8F%D0%B4.jpg" alt="Часть команды на дорожке среди деревьев" loading="lazy" decoding="async"></a>
+                  <figcaption>Оставшийся отряд</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="scene with-photo" id="games-3">
+              <p>Потом всем выдали бейджи. Организаторы сказали, что теперь участники — их собственность. Кто не справится, погибнет. На фотографии из зала люди сидят в рядах, у многих на шее бейджи. По кадру можно подумать, что все ждут начала обычного мероприятия. К тому моменту часть похищенных уже погибла.</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D0%B6%D0%B4%D1%83%D1%82%20%D1%83%D1%87%D0%B5%D1%81%D1%82%D0%B8.jpg" aria-label="Открыть фото «Ждут своей участи» в полном размере"><img width="1280" height="960" src="%D0%B6%D0%B4%D1%83%D1%82%20%D1%83%D1%87%D0%B5%D1%81%D1%82%D0%B8.jpg" alt="Люди с бейджами в зрительном зале" loading="lazy" decoding="async"></a>
+                  <figcaption>Ждут своей участи</figcaption>
+                </figure>
+              </div>
+            </div>
+          </section>
+          <section id="puzzles" aria-labelledby="puzzles-title">
+            <h2 id="puzzles-title">Две загадки</h2>
+            <div class="scene scene-pair" id="puzzles-1">
+              <p>Под конец у команды оставалось два листа с загадками. Организаторы обещали отпустить их, если они решат обе. Сохранились фотографии листов. На них видны рукописные записи, а времени дописать решение уже не было.</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D0%B7%D0%B0%D0%B3%D0%B0%D0%B4%D0%BA%D0%B0%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%83%D1%8E%20%D0%BE%D0%BD%D0%B8%20%D0%BD%D0%B5%20%D1%81%D0%BC%D0%BE%D0%B3%D0%BB%D0%B8%20%D1%80%D0%B0%D0%B7%D0%B3%D0%B0%D0%B4%D0%B0%D1%82%D1%8C.jpg" aria-label="Открыть фото «Первая неразгаданная загадка» в полном размере"><img width="960" height="1280" src="%D0%B7%D0%B0%D0%B3%D0%B0%D0%B4%D0%BA%D0%B0%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%83%D1%8E%20%D0%BE%D0%BD%D0%B8%20%D0%BD%D0%B5%20%D1%81%D0%BC%D0%BE%D0%B3%D0%BB%D0%B8%20%D1%80%D0%B0%D0%B7%D0%B3%D0%B0%D0%B4%D0%B0%D1%82%D1%8C.jpg" alt="Лист с рукописными заметками, разделённый на четыре части" loading="lazy" decoding="async"></a>
+                  <figcaption>Первая неразгаданная загадка</figcaption>
+                </figure>
+                <figure>
+                  <a href="%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B3%D0%B0%D0%B4%D0%BA%D0%B8.jpg" aria-label="Открыть фото «Вторая неразгаданная загадка» в полном размере"><img width="960" height="1280" src="%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B3%D0%B0%D0%B4%D0%BA%D0%B8.jpg" alt="Второй лист с рукописными надписями" loading="lazy" decoding="async"></a>
+                  <figcaption>Вторая неразгаданная загадка</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="scene" id="puzzles-2">
+              <p>Когда организаторы собрались убить одного из друзей, Антон вмешался. «Вы там охуели?» — спросил он. Ему сказали, что теперь убьют и его. «Ладно. Тогда уж все умрём», — ответил Антон.</p>
+            </div>
+          </section>
+          <section id="stage" aria-labelledby="stage-title">
+            <h2 id="stage-title">Последние слова</h2>
+            <div class="scene with-photo" id="stage-1">
+              <p>Их вывели на сцену и потребовали назвать разгадку. Антон держал телефон, когда к нему обратились. На снимке с этого момента он смеётся. Рядом стоят его друзья.</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D0%BF%D0%BE%D1%81%D0%BB%D0%B0%D0%BB%20%D0%B2%D1%81%D0%B5%D1%85%20%D0%BD%D0%B0%D1%85%D1%83%D0%B9%20%D1%82%D0%B5%D1%85%20%D0%BA%D1%82%D0%BE%20%D0%B5%D0%B3%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D0%BB.jpg" aria-label="Открыть фото «Антон отказывается отвечать» в полном размере"><img width="1280" height="854" src="%D0%BF%D0%BE%D1%81%D0%BB%D0%B0%D0%BB%20%D0%B2%D1%81%D0%B5%D1%85%20%D0%BD%D0%B0%D1%85%D1%83%D0%B9%20%D1%82%D0%B5%D1%85%20%D0%BA%D1%82%D0%BE%20%D0%B5%D0%B3%D0%BE%20%D1%83%D0%BA%D1%80%D0%B0%D0%BB.jpg" alt="Антон смеётся, держа телефон, рядом стоят товарищи" loading="lazy" decoding="async"></a>
+                  <figcaption>Антон отказывается отвечать</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="scene" id="stage-2">
+              <p>«Идите нахуй. Нихуя мы вам не скажем. ОНЭ всё равно лучшая». Ребята его поддержали. Один из них сказал: «Вы убили моего друга. Я вам ничего не скажу».</p>
+            </div>
+            <div class="scene with-photo" id="stage-3">
+              <p>Последние слова Антона были короткими. «Стреляйте в меня нахуй».</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D0%B7%D0%BD%D0%B0%D0%B5%D1%82%20%D1%87%D1%82%D0%BE%20%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%B5%D0%BB%D1%8F%D1%8E%D1%82.jpg" aria-label="Открыть фото «Антон знает, что его расстреляют» в полном размере"><img width="1280" height="854" src="%D0%B7%D0%BD%D0%B0%D0%B5%D1%82%20%D1%87%D1%82%D0%BE%20%D1%80%D0%B0%D1%81%D1%81%D1%82%D1%80%D0%B5%D0%BB%D1%8F%D1%8E%D1%82.jpg" alt="Антон и товарищи стоят на сцене" loading="lazy" decoding="async"></a>
+                  <figcaption>Антон знает, что его расстреляют</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="scene with-photo" id="stage-4">
+              <p>Затем раздались выстрелы. Антон и его товарищи погибли. Очевидцы потом рассказывали, что в последние секунды ребята улыбались. Последнее фото команды осталось таким, каким его сделали тогда: все теснятся в кадре, чтобы поместиться.</p>
+              <div class="figures">
+                <figure>
+                  <a href="%D1%84%D0%BE%D1%82%D0%BE%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%BE%D1%88%D0%BB%D0%B0%20%D1%82%D1%80%D0%B0%D1%88%D0%B3%D0%B5%D0%B4%D0%B8%D1%8F.jpg" aria-label="Открыть фото «Последнее задокументированное фото команды» в полном размере"><img width="960" height="1280" src="%D1%84%D0%BE%D1%82%D0%BE%20%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B8%D0%B7%D0%BE%D1%88%D0%BB%D0%B0%20%D1%82%D1%80%D0%B0%D1%88%D0%B3%D0%B5%D0%B4%D0%B8%D1%8F.jpg" alt="Команда на последнем общем снимке" loading="lazy" decoding="async"></a>
+                  <figcaption>Последнее задокументированное фото команды</figcaption>
+                </figure>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+      <details class="appearance" id="appearance" open>
+        <summary>Внешний вид</summary>
+        <fieldset>
+          <legend>Размер текста</legend>
+          <label><input type="radio" name="size" value="normal" checked> Обычный</label>
+          <label><input type="radio" name="size" value="large"> Крупный</label>
+        </fieldset>
+        <fieldset>
+          <legend>Тема</legend>
+          <label><input type="radio" name="theme" value="light" checked> Светлая</label>
+          <label><input type="radio" name="theme" value="dark"> Тёмная</label>
+        </fieldset>
+      </details>
+      <div class="categories">Раздел · Художественные истории</div>
+    </article>
+  </main>
+  <footer class="footer"><div class="frame"><span>ОНЭкипедия</span><a href="#top">В начало статьи ↑</a></div></footer>
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head"><p id="viewer-title"></p><form method="dialog"><button autofocus>Закрыть</button></form></div>
+    <img alt="">
+  </dialog>
+  <script>
+const page = document.documentElement;
+const mobile = matchMedia('(max-width: 760px)');
+const compact = matchMedia('(max-width: 1140px)');
+const contents = document.querySelector('.contents');
+const appearance = document.querySelector('.appearance');
+contents.open = !mobile.matches;
+appearance.open = !compact.matches;
+document.querySelector('.appearance-link').addEventListener('click', () => { appearance.open = true; });
+contents.addEventListener('click', (event) => {
+  if (mobile.matches && event.target.closest('a')) contents.open = false;
+});
+appearance.addEventListener('change', (event) => {
+  page.dataset[event.target.name] = event.target.value;
+});
+
+const search = document.querySelector('.search');
+const searchBox = document.querySelector('#article-search');
+const results = document.querySelector('#search-results');
+const searchStatus = results.querySelector('p');
+const list = results.querySelector('ul');
+const scenes = [...document.querySelectorAll('.scene')];
+const normalize = (value) => value.toLocaleLowerCase('ru').replaceAll('ё', 'е').trim();
+search.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const query = normalize(searchBox.value);
+  const hits = query ? scenes.filter((scene) => normalize(scene.textContent).includes(query)) : [];
+  list.replaceChildren();
+  searchStatus.textContent = !query ? 'Введите слово или фразу.' : hits.length ? 'Совпадений: ' + hits.length : 'Совпадений нет.';
+  for (const scene of hits) {
+    const link = document.createElement('a');
+    const item = document.createElement('li');
+    const paragraph = scene.querySelector('p').textContent.trim();
+    const figure = [...scene.querySelectorAll('figcaption')].find((caption) => normalize(caption.textContent).includes(query));
+    const text = normalize(paragraph).includes(query) || !figure ? paragraph : figure.textContent;
+    const start = Math.max(0, normalize(text).indexOf(query) - 25);
+    const end = start + 75;
+    link.href = '#' + scene.id;
+    link.textContent = (start ? '…' : '') + text.slice(start, end) + (text.length > end ? '…' : '');
+    item.append(link);
+    list.append(item);
+  }
+  results.hidden = false;
+});
+results.addEventListener('click', (event) => {
+  if (event.target.closest('a')) results.hidden = true;
+});
+search.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    results.hidden = true;
+    searchBox.focus();
+  }
+});
+document.addEventListener('click', (event) => {
+  if (!search.contains(event.target)) results.hidden = true;
+});
+
+const viewer = document.querySelector('.viewer');
+const fullImage = viewer.querySelector('img');
+const viewerTitle = viewer.querySelector('#viewer-title');
+document.querySelectorAll('figure a').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !viewer.showModal) return;
+    event.preventDefault();
+    fullImage.src = link.href;
+    fullImage.alt = link.querySelector('img').alt;
+    viewerTitle.textContent = link.parentElement.querySelector('figcaption').textContent;
+    viewer.showModal();
+  });
+});
+viewer.addEventListener('click', (event) => {
+  if (event.target !== viewer) return;
+  const rect = viewer.getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) viewer.close();
+});
+  </script>
+</body>
+</html>
